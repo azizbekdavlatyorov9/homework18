@@ -6,12 +6,12 @@ const { addTask, updateTaskStatus, getTasksByStatus, deleteTask, searchTask, tas
 const taskRouter = Router()
 
 
-taskRouter.get("/tasks", getTasksByStatus)
+taskRouter.get("/tasks/filter", getTasksByStatus)
 taskRouter.post("/add_task", addTask)
 taskRouter.put("/update_task/:id", updateTaskStatus)
 taskRouter.delete("/delete_task/:id", deleteTask)
-taskRouter.get("/tasks", searchTask)
-taskRouter.get("/boards/1/task-count", taskCount)
+taskRouter.get("/tasks/search", searchTask)
+taskRouter.get("/boards/:id/task-count", taskCount)
 
 
 
